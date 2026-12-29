@@ -1,0 +1,6 @@
+{
+  "name": "Toppers Desk — CBSE Study Hub",
+  "description": "AI-powered CBSE student study hub for Class 9, 10, and 12 with NCERT solutions, revision notes, 10-year board PYQs, timed mock tests, AI oral viva examiner, and 24/7 doubt tutor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
